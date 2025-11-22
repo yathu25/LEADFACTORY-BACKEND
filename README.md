@@ -118,13 +118,13 @@ At a high level, LeadFlow consists of:
 - **LeadFlow Status Updater Lambda** – updates screening status and logs status-change events.
 - **Amazon DynamoDB** – stores screening records and status events in separate tables.
 
-![LeadFlow Architecture Diagram](./images/Architecture_LeadFlow.png)
+![LeadFlow Architecture Diagram](./images/architecture_diagram.png)
 
 ## Sequence Diagram
 
 The sequence diagram below shows the end-to-end flow for a screening request: from the PI submitting a job in the Next.js UI, through API Gateway and the API Lambda, into DynamoDB, and then asynchronously through the Step Functions orchestrator and Status Updater Lambda, before being read back by the UI.
 
-![LeadFlow Sequence Diagram](./images/Sequence_LeadFlow.jpg)
+![LeadFlow Sequence Diagram](./images/sequence_diagram.jpg)
 
 ## Limitations
 
